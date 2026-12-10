@@ -1,5 +1,7 @@
 # Qapitum
 
+CA: 0xee41c3b103842cA5B6578e4f029967DBee357372
+
 **Non-Custodial Post-Quantum USDG Yield Infrastructure for Robinhood Chain**
 
 [qapitum.tech](https://qapitum.tech) · [Protocol Specification](https://qapitum.tech/protocol/) · [Security Model](https://qapitum.tech/security/) · [Transparency](https://qapitum.tech/transparency/) · [X (@qapitum)](https://x.com/qapitum)
