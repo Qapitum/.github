@@ -11,7 +11,7 @@ Qapitum deploys deterministic, non-upgradeable personal smart-contract vaults (`
 - **Post-Quantum Exit Authorization:** Every exit verifies a `2,420`-byte ML-DSA-44 signature onchain against the vault's pinned `20,545`-byte NTT public-key blob (`EXTCODEHASH`) via `PQVerifierAdapter`.
 - **True Self Custody:** Zero administrative keys, zero proxy upgrade hooks, zero transferable wrapper tokens, and zero ECDSA withdrawal bypasses.
 - **Independent Recovery CLI:** Generate Argon2id + AES-256-GCM backups locally, verify restore decryption, and exit from any gas-paying EVM account via `pnpm cli withdraw` with zero website or backend dependency.
-- **Live Robinhood Chain Staking & Telemetry:** Direct non-custodial USDG yield staking (`Steakhouse USDG`, `0xBeEff033F34C046626B8D0A041844C5d1A5409dd`) and real-time market telemetry run live on Robinhood Chain Mainnet (`4663`).
+- **Live Robinhood Chain Mainnet Suite:** Direct non-custodial USDG yield staking (`Steakhouse USDG`, `0xBeEff033F34C046626B8D0A041844C5d1A5409dd`) and personal post-quantum vaults (`QapitumVaultFactory`, [`0x1C6A7ABb4CfD08304823fa3A4cBC350fe773e0D7`](https://robinhoodchain.blockscout.com/address/0x1C6A7ABb4CfD08304823fa3A4cBC350fe773e0D7), `3.00%` realized-yield burn to `0x000000000000000000000000000000000000dEaD`) run live on Robinhood Chain Mainnet (`4663`).
 
 ## Repository
 
